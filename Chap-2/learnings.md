@@ -1,4 +1,4 @@
-# Chapter One: Branching Strategy
+# Chapter Two: Branching Strategy
 
 ## DevOps Environments
 

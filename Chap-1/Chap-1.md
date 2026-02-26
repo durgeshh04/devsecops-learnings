@@ -30,7 +30,7 @@ How to manage access using Role-Based Access Control (RBAC):
 
 - Teams/Groups: Creating specific teams like Developers, Reviewers, and DevOps.
 
-- Roles: Set repository rules.
+- Roles: Set role of member in the teams.
 
 - Write: For developers to push code and create branches.
 
